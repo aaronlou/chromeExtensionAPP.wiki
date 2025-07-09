@@ -1,31 +1,15 @@
-# 隐私权政策
-
-**生效日期：2025年7月9日**
-
-本隐私权政策适用于 [扩展名称]（以下简称“本扩展”）。
-
-## 1. 我们收集的信息
-
-本扩展不收集、存储或传输任何个人身份信息。
-
-我们使用 [Unsplash API](https://unsplash.com/developers) 来获取随机摄影作品。Unsplash 可能会收集匿名使用数据，具体请参考 [Unsplash 隐私政策](https://unsplash.com/privacy)。
-
-## 2. 第三方服务
-
-本扩展使用以下第三方服务：
-
-- **Unsplash API**：用于获取摄影作品。Unsplash 可能会记录匿名请求数据。
-
-## 3. 数据安全
-
-我们致力于保护用户隐私，不会与任何第三方共享用户数据。
-
-## 4. 隐私政策的变更
-
-我们可能会不时更新本隐私政策。任何变更将在本页面发布，并立即生效。
-
-## 5. 联系我们
-
-如果您对本隐私政策有任何疑问，请通过以下方式联系我们：
-
-- 邮箱：siyuanlou@gmail.com
+Effective Date: July 9, 2025
+This Privacy Policy applies to the Chrome extension "Photography" (hereinafter referred to as "this extension").
+1. Information We Collect
+This extension does not collect, store, or transmit any personally identifiable information.
+We use the [Unsplash API](https://unsplash.com/developers) to fetch random photography works. Unsplash may collect anonymous usage data. Please refer to the [Unsplash Privacy Policy](https://unsplash.com/privacy) for more details.
+2. Third-Party Services
+This extension uses the following third-party services:
+Unsplash API: Used to retrieve photography works. Unsplash may log anonymous request data.
+3. Data Security
+We are committed to protecting user privacy and do not share user data with any third parties.
+4. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Any changes will be posted on this page and will take effect immediately.
+5. Contact Us
+If you have any questions about this Privacy Policy, please contact us at:
+Email: [siyuanlou@gmail.com](mailto:siyuanlou@gmail.com)
